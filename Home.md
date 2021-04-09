@@ -1,4 +1,4 @@
-# Wiki Home
+# Example Wiki
 ## Table of contents
 <!--starttoc-->
 - **Pipeline**
