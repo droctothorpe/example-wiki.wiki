@@ -1,11 +1,11 @@
 <!--starttoc-->
 **Pipeline**  
-˃ [CD](./Pipeline%3ACD)  
-˃ [CI](./Pipeline%3ACI)  
+ᐅ [CD](./Pipeline%3ACD)  
+ᐅ [CI](./Pipeline%3ACI)  
 **Standards**  
-˃ [Development](./Standards%3ADevelopment)  
+ᐅ [Development](./Standards%3ADevelopment)  
 **Testing**  
-˃ [Integration](./Testing%3AIntegration)  
-˃ [Performance](./Testing%3APerformance)  
-˃ [Unit](./Testing%3AUnit)  
+ᐅ [Integration](./Testing%3AIntegration)  
+ᐅ [Performance](./Testing%3APerformance)  
+ᐅ [Unit](./Testing%3AUnit)  
 <!--endtoc-->
