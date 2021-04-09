@@ -2,11 +2,12 @@
 ## Table of contents
 <!--starttoc-->
 - **Pipeline**
-  - [CD](./Pipeline%3ACD.md)
-  - [CI](./Pipeline%3ACI.md)
+  - [CD](./Pipeline%3ACD)
+  - [CI](./Pipeline%3ACI)
 - **Standards**
-  - [Development](./Standards%3ADevelopment.md)
+  - [Development](./Standards%3ADevelopment)
 - **Testing**
-  - [Performance](./Testing%3APerformance.md)
-  - [Unit](./Testing%3AUnit.md)
+  - [Integration](./Testing%3AIntegration)
+  - [Performance](./Testing%3APerformance)
+  - [Unit](./Testing%3AUnit)
 <!--endtoc-->
